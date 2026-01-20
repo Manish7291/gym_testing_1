@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gallery | Raw Training Gym</title>
+  <meta name="description" content="See Raw Training Gym in action: facility, classes, and member transformations." />
+  <meta name="keywords" content="gym gallery, workout photos, fitness studio" />
+  <meta property="og:title" content="Gallery - Raw Training Gym" />
+  <meta property="og:description" content="Facility, classes, and transformation highlights." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1600&auto=format&fit=crop" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top border-bottom border-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><img src="assets/images/favicon.svg" width="28" height="28" class="me-2" alt="Logo"> Raw Training Gym</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="trainers.html">Trainers</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="schedule.html">Schedule</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-hero" style="--bg-img: url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1600&auto=format&fit=crop');">
+    <div class="content container">
+      <h1>Gallery</h1>
+      <p>Facility, classes, and transformation highlights.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Gallery</h2>
+      <p class="section-subtitle">A look into our facility, classes, and member wins.</p>
+      <div class="gallery-grid mt-3" data-lightbox>
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1200&auto=format&fit=crop" alt="Strength training area" />
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1200&auto=format&fit=crop" alt="Cardio and conditioning class" />
+        <img src="https://images.unsplash.com/photo-1517960413843-0aee8e2d67dd?q=80&w=1200&auto=format&fit=crop" alt="Member transformation showcase" />
+        <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba?q=80&w=1200&auto=format&fit=crop" alt="Yoga and mobility session" />
+        <img src="https://images.unsplash.com/photo-1519311965067-38f4f5b1c0d7?q=80&w=1200&auto=format&fit=crop" alt="Bootcamp group energy" />
+        <img src="assets/images/placeholder-images/placeholder.svg" alt="Raw Training Gym branding" />
+      </div>
+    </div>
+  </section>
+
+  <footer class="section pt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <h5>Newsletter</h5>
+          <form id="newsletterForm" class="d-flex gap-2">
+            <input type="email" name="email" class="form-control bg-card text-light" placeholder="Your email" required>
+            <button class="btn btn-accent" type="submit">Subscribe</button>
+          </form>
+          <div class="form-status mt-2"></div>
+        </div>
+        <div class="col-md-6">
+          <h5>Share</h5>
+          <p class="muted">Tag us in your training shots!</p>
+          <a href="https://instagram.com" class="btn btn-outline-light">Instagram</a>
+          <a href="https://facebook.com" class="btn btn-outline-light ms-2">Facebook</a>
+        </div>
+      </div>
+      <hr class="border-secondary mt-4" />
+      <div class="d-flex justify-content-between align-items-center py-3">
+        <small class="muted">© <span id="year"></span> Raw Training Gym</small>
+        <div class="d-flex gap-3">
+          <a class="footer-link" href="https://instagram.com"><i class="fa-brands fa-instagram"></i></a>
+          <a class="footer-link" href="https://facebook.com"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="whatsapp-float"><a href="https://wa.me/916239779738" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp fa-lg"></i></a></div>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
